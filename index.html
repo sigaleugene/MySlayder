@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Слайдер</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Yeseva+One&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="MainWrap">
+
+
+        <div class="leftSide">
+             <div class="TopMenu"></div>
+            <div class="tableWrap">
+                <table class="rightSideTable">
+                    <tr>
+                        <td class="td" colspan="2">
+                            <div class="text1">Completed <br /> projects ________ </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="td" colspan="2">
+                            <div class="text3">Only a small part of the work performed by our company is presented <br>
+                                on the site. For 14 years on in the construction
+                                market we have made happy more than 1000 families </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="td">
+                            <div class="text2">City:</div>
+                        </td>
+                        <td class="td">
+                            <div class="text2">APARTMENT AREA:</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="td">
+                            <div class="text3">Rostov-on-Don <br />LCD admiral</div>
+                        </td>
+                        <td class="td">
+                            <div class="text3">81 m2</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="td">
+                            <div class="text2">REPAIR TIME:</div>
+                        </td>
+                        <td class="td">
+                            <div class="text2">REPAIR CONST:</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="td">
+                            <div class="text3">3.5 months </div>
+                        </td>
+                        <td class="td">
+                            <div class="text3">Upon request</div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="arrowPointWrap">
+                <img class="arrow" src="leftArrow.png" onclick="previewImage()" />
+                <div id="Point1" class="slider-nav " onclick="changeImage(0)"></div>
+                <div id="Point2" class="slider-nav " onclick="changeImage(1)"></div>
+                <div id="Point3" class="slider-nav " onclick="changeImage(2)"></div>
+                <img class="arrow" src="rightArrow.png" onclick="nextImage()" />
+            </div>
+        </div>
+        <div class="rightSide">
+            <div class="TopMenu">
+                <div id="Tab1" class="tab" onclick="changeImage(0)">
+                    Rostov-on-Don, Admiral
+                </div>
+                <div id="Tab2" class="tab" onclick="changeImage(1)">
+                    Sochi Thieves
+                </div>
+                <div id="Tab3" class="tab" onclick="changeImage(2)">
+                    Rostov-on-Don Patriotic
+                </div>
+            </div>
+            <img id="image1" class="mainImg" src="image1.png" />
+        </div>
+
+
+
+
+    </div>
+    </div>
+    <script src="script.js">
+
+    </script>
+</body>
+
+</html>

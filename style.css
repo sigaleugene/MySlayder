@@ -1,0 +1,133 @@
+.yeseva-one-regular {
+  font-family: "Yeseva One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    background-color: black;
+
+    height: auto;
+    font-family: "Yeseva One", serif;
+}
+
+.MainWrap{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    margin: 70px;
+    width: auto;
+}
+
+.TopMenu{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+.tab{
+ 
+     color: #FFFFFF;
+     text-align:left;
+     font-size: 14px;
+     margin-bottom: 2px;
+}
+
+.unSelectTab{
+    color: #ffffff;
+}
+
+.selectTab{
+    color:#E3B873;
+    border-bottom: solid 2px #E3B873;
+}
+
+.leftSide{
+    display: flex;
+    flex-direction: column; 
+    justify-content: start;
+}
+
+.rightSide{
+    display: flex;
+    flex-direction: column; 
+    justify-content: start;
+}
+
+.arrowPointWrap{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    height: 30px;
+    align-items: center;
+}
+
+
+.slider-nav  {
+    display: block;
+    width: 10px; /* Ширина точки */
+    height: 10px; /* Высота точки */
+    background-color: #FFFFFF; /* Цвет точки */
+    opacity: 0.3;
+    border-radius: 50%; /* Делаем круглым */
+    text-decoration: none;
+    margin: 10px;
+}
+
+.slider-nav .active {
+    background-color: black; /* Цвет активной точки */
+}
+
+
+
+.arrow{
+    height: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.selctPoint{
+    opacity: 1;
+}
+
+
+.tableWrap{
+   margin-right: 50px;
+}
+
+.td{
+     width: 50%;
+}
+
+.text1{
+   text-align:left;
+   vertical-align: top;
+   font-size: 27px;
+   color :  #E3B873;
+   margin-bottom: 34px;
+}
+
+.text2{
+   text-align:left;
+   font-size: 18px;
+   color :   #E3B873;
+   margin-bottom: 9px;
+}
+
+.text3{
+   text-align:left;
+   font-size: 13px;
+   color :  #ffffff;
+   margin-bottom: 34px;
+   font-family: "Nunito Sans", sans-serif;
+
+}
+
+.mainImg{
+    max-width: 100%;
+    height: auto;
+}
+
+
